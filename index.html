@@ -1,3 +1,1372 @@
-
 <!DOCTYPE html>
-<html><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover"/><meta name="wpk-bid" content="blm-qianwen-claw"/><meta name="nightmode" content="disable"/><meta name="wpk-rel" content="1.0.39"/><style>html[data-theme='dark'],html[data-theme='dark'] body,html[data-theme='dark'] #root{background:#222;color-scheme:dark}</style><script>try{var isDark=window.QK_THEME_TYPE==='night'||localStorage.getItem('tongyi-theme-preference')==='dark'||/theme-mode=(dark|night)/.test(document.cookie);if(isDark){document.documentElement.setAttribute('data-theme','dark');document.documentElement.style.colorScheme='dark';}}catch(e){}</script><script>window.__itrace_conf={bid:"blm-qianwen-claw",rel:"0.0.2",plugins:["jserror", {"id": "interface",forceEnable: true, withReqHeader: true,withRespHeader: true},"resource","blank","fluency",{id:"perf",enableLCP:!0,manual: true,enableLcpNodeIgnore: true}]};</script><script src="https://g.alicdn.com/woodpeckerx/itrace-next/??itrace-jserror.iife.js,itrace-interface.iife.js,itrace-resource.iife.js,itrace-perf.iife.js,itrace-blank.iife.js,itrace-fluency.iife.js,itrace.iife.js"></script><script>window.__itrace && window.__itrace.setReady();</script><title>千问</title><link rel="icon" href="https://img.alicdn.com/imgextra/i4/O1CN01uar8u91DHWktnF2fl_!!6000000000191-2-tps-110-110.png"/><link rel="shortcut icon" href="https://img.alicdn.com/imgextra/i4/O1CN01uar8u91DHWktnF2fl_!!6000000000191-2-tps-110-110.png"/><link rel="stylesheet" href="https://at.alicdn.com/t/a/font_4973022_l634srg9zd.css"/><link rel="stylesheet" href="https://blm.sm.cn/prod/bloom/qianwen-claw/client/static/css/file_preview_styles.c5cfa3c31c945ad87d68.css"/><link rel="stylesheet" href="https://blm.sm.cn/prod/bloom/qianwen-claw/client/static/css/file_preview_styles.c5cfa3c31c945ad87d68.css"/></head><body><div id="root"></div><script>window.__INITIAL_PROPS__ = {};window.ENV_TYPE = 'prod'</script><script src="https://cdn.sm.cn/static/23/04/25/3cde607913ae667784e86b8506c262e8.js"></script><script src="https://cdn.sm.cn/static/23/04/25/e77c34b82e56c058c308b9f602b8b926.js"></script><script src="https://blm.sm.cn/prod/bloom/qianwen-claw/client/static/js/file_preview.7fc336923829b038a56a.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贝壳小猫 · 云端共享表情包库</title>
+<style>
+/* SECTION: tokens */
+:root{
+  --bg:#f2f3f5; --card:#ffffff; --ink:#1f2329; --ink2:#6b7280; --ink3:#9aa0a6;
+  --wc:#07c160; --wc-d:#06a552; --warm:#ff8a4c; --warm-l:#fff3ea; --pink:#ffd9e2;
+  --line:#eceef0; --shadow:0 2px 14px rgba(31,35,41,.07); --r:16px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg)}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink); font-size:15px; line-height:1.5; -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+input,select,textarea{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+.hidden{display:none !important}
+.banner{margin:10px 12px 0;background:#fff4f2;border:1px solid #ffd7d5;color:#c9372f;border-radius:12px;padding:10px 12px;font-size:13px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.banner button{font-size:13px;font-weight:700;color:#fa5151;padding:6px 10px;background:#fff;border:1px solid #ffd7d5;border-radius:8px}
+.banner div{flex:1;min-width:60%}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#c8cdd3;vertical-align:1px}
+.dot.ok{background:#07c160}.dot.bad{background:#fa5151}.dot.busy{background:#ffb020}
+.mini{font-size:12.5px;color:var(--ink3);margin-top:6px}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid #d4d8dd;border-top-color:#07c160;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:4px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.skel{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:16px;color:var(--ink3);font-size:14px}
+.desk-bg{position:fixed;inset:0;background:
+  radial-gradient(circle at 12% 18%,#ffe6d2 0,transparent 42%),
+  radial-gradient(circle at 88% 12%,#dcf7e6 0,transparent 40%),
+  radial-gradient(circle at 70% 85%,#e6ecff 0,transparent 45%),#e9eaee;
+  z-index:-1}
+.phone{max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--bg);
+  box-shadow:0 0 46px rgba(31,35,41,.12);display:flex;flex-direction:column;position:relative}
+@media (min-width:820px){.phone{min-height:min(940px,96vh);margin:2vh auto;border-radius:26px;overflow:hidden}}
+
+/* SECTION: welcome */
+#welcome{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  padding:40px 26px;text-align:center;background:
+  radial-gradient(120% 80% at 50% -10%,#ffd9bd 0,transparent 55%),
+  radial-gradient(100% 60% at 50% 110%,#c9f2da 0,transparent 60%),#fffaf6}
+.pawfield{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.paw{position:absolute;font-size:20px;opacity:.22;animation:float 9s linear infinite}
+@keyframes float{0%{transform:translateY(20px) rotate(-8deg);opacity:0}15%{opacity:.28}100%{transform:translateY(-120px) rotate(10deg);opacity:0}}
+/* SECTION: welcome hero loop */
+.catface{width:170px;height:170px;position:relative;overflow:hidden;border-radius:30px;border:5px solid #fff;
+  background:#fff7f0;box-shadow:0 16px 32px rgba(31,35,41,.17);animation:bob 3.2s ease-in-out infinite}
+.catface svg{position:absolute;left:-6px;top:-6px;width:102%;height:102%;opacity:.3}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);
+  transition:opacity .6s ease, transform 1.6s ease}
+.hero-img.on{opacity:1;transform:scale(1)}
+.hero-ring{position:absolute;inset:-5px;border-radius:32px;pointer-events:none;box-shadow:inset 0 0 0 2px rgba(255,138,76,.42)}
+.hero-count{position:absolute;right:8px;bottom:7px;font-size:11px;font-weight:700;color:#fff;background:rgba(20,22,26,.5);
+  border-radius:999px;padding:2px 8px;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.catface{animation:none}}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.wc-title{font-size:27px;font-weight:800;letter-spacing:1px;margin:0}
+.wc-sub{color:var(--ink2);margin:-14px 0 0;font-size:14px}
+#btnEnter{width:100%;max-width:300px;background:linear-gradient(180deg,#0fd072,var(--wc));color:#fff;
+  font-size:17px;font-weight:700;padding:16px 20px;border-radius:999px;box-shadow:0 10px 22px rgba(7,193,96,.32);
+  transition:transform .16s}
+#btnEnter:active{transform:scale(.97)}
+.wc-tip{font-size:12.5px;color:var(--ink3)}
+
+/* SECTION: topbar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(248,249,250,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);padding:12px 14px 10px}
+.tb-row{display:flex;align-items:center;gap:10px}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e5e7ea;
+  border-radius:999px;padding:0 14px;height:44px}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;height:100%}
+.search svg{width:18px;height:18px;flex:0 0 18px;color:var(--ink3)}
+.newbtn{display:flex;flex-direction:column;align-items:center;gap:2px;width:60px;flex:0 0 auto}
+.newbtn .plus{width:40px;height:40px;border-radius:50%;background:linear-gradient(180deg,#ffa96b,var(--warm));
+  color:#fff;font-size:26px;line-height:38px;text-align:center;box-shadow:0 6px 14px rgba(255,138,76,.36);
+  transition:transform .18s}
+.newbtn:active .plus{transform:rotate(90deg) scale(.94)}
+.newbtn .cap{font-size:11.5px;color:var(--ink2)}
+.result-tip{font-size:12.5px;color:var(--ink3);margin-top:8px}
+
+/* SECTION: feed */
+.feed{flex:1;overflow-y:auto;padding:12px 12px 96px;-webkit-overflow-scrolling:touch}
+.post{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:14px;margin-bottom:14px}
+.post-hd{display:flex;align-items:center;gap:10px}
+.avatar{width:46px;height:46px;border-radius:13px;overflow:hidden;flex:0 0 46px;background:linear-gradient(140deg,#ffd6bd,#ffb37a);
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:19px;position:relative}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar.lg{width:74px;height:74px;flex-basis:74px;border-radius:20px;font-size:30px}
+.avatar.xl{width:92px;height:92px;flex-basis:92px;border-radius:24px;font-size:36px}
+.who{flex:1;min-width:0}
+.nm{font-size:16.5px;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.alias{font-size:11.5px;color:var(--warm);background:var(--warm-l);border-radius:999px;padding:1px 8px;font-weight:600}
+.sub{font-size:12.5px;color:var(--ink3);margin-top:2px;overflow-wrap:anywhere}
+.post-body{margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.st{position:relative;border-radius:12px;overflow:hidden;background:#f6f7f8;aspect-ratio:1/1;
+  display:flex;align-items:center;justify-content:center;cursor:pointer}
+.st img,.st svg{width:100%;height:100%;object-fit:cover;display:block}
+.st .fb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;color:#d7dade;background:#f6f7f8}
+.badge{position:absolute;left:5px;top:5px;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:6px;
+  background:rgba(31,35,41,.62);color:#fff;letter-spacing:.5px}
+.badge.gif{background:rgba(255,138,76,.92)}
+.st .lab{position:absolute;left:0;right:0;bottom:0;font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.55));
+  padding:10px 6px 4px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.post-ft{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.act{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;height:40px;border-radius:11px;
+  color:var(--ink2);font-size:14px;background:#f7f8f9;transition:.16s}
+.act svg{width:18px;height:18px}
+.act:active{transform:scale(.96)}
+.act.on{color:var(--wc);background:#e9f9f0;font-weight:700}
+.act.hot{color:var(--warm);background:var(--warm-l);font-weight:700}
+.comments{margin-top:10px;background:#f8f9fa;border-radius:12px;padding:10px 12px}
+.cm{display:flex;gap:8px;padding:6px 0}
+.cm + .cm{border-top:1px solid #eef0f2}
+.cm-av{width:30px;height:30px;border-radius:9px;flex:0 0 30px;background:linear-gradient(140deg,#c6d8ff,#8fa8ff);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;overflow:hidden}
+.cm-av img{width:100%;height:100%;object-fit:cover}
+.cm-bd{flex:1;min-width:0}
+.cm-nm{font-size:13px;color:var(--wc-d);font-weight:600}
+.cm-tx{font-size:14px;margin-top:1px;overflow-wrap:anywhere}
+.cm-st{margin-top:5px;width:74px;height:74px}
+.cm-tm{font-size:11.5px;color:var(--ink3);margin-top:2px}
+.cform{display:flex;gap:8px;align-items:center;margin-top:8px}
+.cform input{flex:1;min-width:0;height:40px;border:1px solid #e5e7ea;border-radius:999px;padding:0 14px;font-size:16px;background:#fff}
+.cform button{height:40px;padding:0 14px;border-radius:999px;background:var(--wc);color:#fff;font-size:14px;font-weight:600}
+.cform .pick{background:#fff;border:1px solid #e5e7ea;color:var(--ink2);font-size:18px;width:40px;flex:0 0 40px;padding:0}
+.empty{text-align:center;color:var(--ink3);padding:44px 20px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow)}
+.empty .big{font-size:44px;margin-bottom:8px}
+.empty b{color:var(--ink2)}
+
+/* SECTION: tabbar */
+.tabbar{position:sticky;bottom:0;z-index:20;display:flex;background:rgba(252,252,253,.97);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);padding:6px 8px calc(6px + var(--safe-b))}
+.tab{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 4px;border-radius:12px;color:var(--ink3)}
+.tab svg{width:23px;height:23px}
+.tab span{font-size:12.5px}
+.tab.on{color:var(--wc);font-weight:700;background:linear-gradient(180deg,rgba(7,193,96,.08),transparent)}
+
+/* SECTION: me page */
+.me-wrap{flex:1;overflow-y:auto;padding:18px 14px 96px}
+.me-card{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:18px;display:flex;align-items:center;gap:14px}
+.me-info{flex:1;min-width:0}
+.me-nm{font-size:20px;font-weight:800;overflow-wrap:anywhere}
+.me-sub{font-size:13px;color:var(--ink3);margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:10px;margin-top:14px}
+.stat{background:#fff;border-radius:14px;padding:12px 8px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:21px;font-weight:800;color:var(--ink)}
+.stat span{font-size:12px;color:var(--ink3)}
+.sec{background:#fff;border-radius:16px;box-shadow:var(--shadow);margin-top:14px;overflow:hidden}
+.sec-h{padding:13px 15px;font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:10px;padding:13px 15px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .k{flex:1;min-width:0;font-size:14.5px}
+.row .v{color:var(--ink3);font-size:13.5px;max-width:52%;overflow-wrap:anywhere}
+.field{padding:13px 15px;border-bottom:1px solid var(--line)}
+.field label{display:block;font-size:13px;color:var(--ink2);margin-bottom:6px}
+.field .req{color:#fa5151}
+.field input,.field select{width:100%;max-width:100%;height:46px;border:1px solid #e5e7ea;border-radius:12px;padding:0 13px;
+  font-size:16px;background:#fbfcfd;outline:0}
+.field input:focus,.field select:focus,.cform input:focus{border-color:var(--wc);background:#fff}
+.hint{font-size:12px;color:var(--ink3);margin-top:6px}
+.btn{display:block;width:100%;height:48px;border-radius:14px;background:var(--wc);color:#fff;font-weight:700;font-size:16px}
+.btn:active{transform:scale(.99)}
+.btn.ghost{background:#f2f3f5;color:var(--ink2)}
+.btn.warm{background:linear-gradient(180deg,#ffa96b,var(--warm))}
+.btn.danger{background:#fff1f0;color:#fa5151;border:1px solid #ffd7d5}
+.btn-row{display:flex;gap:10px;margin-top:14px}
+.btn-row .btn{flex:1;min-width:0;width:auto}
+
+/* SECTION: modal */
+.mask{position:fixed;inset:0;background:rgba(20,22,26,.5);z-index:60;display:flex;align-items:flex-end;justify-content:center}
+@media (min-width:820px){.mask{align-items:center}}
+.modal{width:100%;max-width:480px;max-height:92vh;max-height:92dvh;background:#f7f8f9;border-radius:22px 22px 0 0;
+  display:flex;flex-direction:column;overflow:hidden;animation:up .26s ease}
+@media (min-width:820px){.modal{border-radius:22px;max-height:88vh}}
+@keyframes up{from{transform:translateY(24px);opacity:.4}}
+.m-hd{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.m-tt{flex:1;min-width:0;font-weight:800;font-size:16.5px}
+.m-x{width:34px;height:34px;border-radius:50%;background:#f2f3f5;color:var(--ink2);font-size:19px;line-height:34px;text-align:center;flex:0 0 34px}
+.m-bd{flex:1;min-width:0;overflow-y:auto;padding:14px 16px 18px}
+.m-ft{padding:12px 16px calc(14px + var(--safe-b));background:#fff;border-top:1px solid var(--line)}
+.steps{display:flex;gap:6px;padding:10px 16px 0;background:#fff}
+.step{flex:1;min-width:0;height:4px;border-radius:99px;background:#e6e8eb}
+.step.on{background:var(--warm)}
+.step-cap{font-size:12px;color:var(--ink3);padding:6px 16px 10px;background:#fff}
+.upl{margin-top:12px}
+.upl-h{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.upl-h b{font-size:14.5px}
+.upl-h .n{font-size:12px;color:var(--ink3)}
+.upl-h .add{margin-left:auto;font-size:13px;font-weight:700;color:var(--wc);background:#e9f9f0;padding:7px 12px;border-radius:999px}
+.pv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.pv{position:relative;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);aspect-ratio:1/1;
+  display:flex;align-items:center;justify-content:center}
+.pv img,.pv svg{width:100%;height:100%;object-fit:cover}
+.pv .rm{position:absolute;right:4px;top:4px;width:22px;height:22px;border-radius:50%;background:rgba(20,22,26,.66);
+  color:#fff;font-size:14px;line-height:22px;text-align:center}
+.pv .cap{position:absolute;left:0;right:0;bottom:0;font-size:11px;background:rgba(0,0,0,.5);color:#fff;padding:8px 4px 3px;
+  text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zone-empty{border:1.5px dashed #dfe2e6;border-radius:12px;padding:14px;text-align:center;color:var(--ink3);font-size:13px}
+.pick-chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;padding:7px 11px;border-radius:999px;background:#fff;border:1px solid #e5e7ea;color:var(--ink2)}
+.chip:active{border-color:var(--warm);color:var(--warm)}
+.card-row{display:flex;gap:14px;align-items:center}
+.tag{font-size:11.5px;color:var(--ink2);background:#f2f3f5;border-radius:6px;padding:2px 7px}
+.lightbox{position:fixed;inset:0;background:rgba(12,14,17,.88);z-index:80;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:14px;padding:22px}
+.lightbox .frame{max-width:min(92vw,420px);max-height:66vh;border-radius:16px;overflow:hidden;background:#fff;display:flex;
+  align-items:center;justify-content:center}
+.lightbox img,.lightbox svg{max-width:100%;max-height:66vh;object-fit:contain}
+.lightbox .cap{color:#fff;font-size:14px;text-align:center}
+.lightbox .tip{color:rgba(255,255,255,.6);font-size:12.5px}
+#toast{position:fixed;left:50%;top:18%;transform:translateX(-50%);background:rgba(20,22,26,.9);color:#fff;
+  padding:11px 18px;border-radius:12px;font-size:14px;z-index:120;max-width:86vw;text-align:center;transition:opacity .25s}
+.pop{animation:pop .32s ease}
+@keyframes pop{40%{transform:scale(1.32)}}
+.heart{position:absolute;font-size:22px;animation:hr .7s ease-out forwards;pointer-events:none}
+@keyframes hr{to{transform:translateY(-42px) scale(1.25);opacity:0}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="desk-bg"></div>
+
+<!-- SECTION: demo assets（示例图片仅作为内置素材，运行时用 dataset.image 注入） -->
+<div id="demoAssets" hidden aria-hidden="true">
+  <img data-key="mengniuA" data-image="https://agent.qianwen.com/uploads/16c4d51f3172dc19fb3ae59d83b5e621.jpg" alt="蒙牛的头像">
+  <img data-key="mengniu1" data-image="https://agent.qianwen.com/uploads/bcbd59d1763e2387acb736fa2612caeb.jpg" alt="蒙牛的表情包">
+  <img data-key="me1" data-image="https://agent.qianwen.com/service/66315091-83b9-4a/2442510cf6434b2ca0e0ed53018de0c3" alt="小猫头像">
+
+  <div data-anim="bounce" data-label="蹦蹦跳跳" data-kind="gif">
+    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="background:#fff3e6">
+      <g>
+        <ellipse cx="60" cy="108" rx="30" ry="6" fill="#ffc9a3"/>
+        <g style="animation:jump 1.05s ease-in-out infinite">
+          <circle cx="60" cy="66" r="30" fill="#ffb066"/>
+          <path d="M36 44 L30 20 L54 34 Z" fill="#ffb066"/><path d="M84 44 L90 20 L66 34 Z" fill="#ffb066"/>
+          <path d="M38 46 L35 30 L50 38 Z" fill="#ffd9b3"/><path d="M82 46 L85 30 L70 38 Z" fill="#ffd9b3"/>
+          <circle cx="49" cy="62" r="4.4" fill="#3a2b1f"/><circle cx="71" cy="62" r="4.4" fill="#3a2b1f"/>
+          <path d="M57 72 h6 l-3 4 Z" fill="#e26d5a"/>
+          <path d="M60 76 q-7 8 -14 3 M60 76 q7 8 14 3" stroke="#3a2b1f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+      <style>@keyframes jump{50%{transform:translateY(-13px) scaleY(1.04)}}</style>
+    </svg>
+  </div>
+  <div data-anim="wiggle" data-label="疯狂甩尾" data-kind="gif">
+    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="background:#e9f9f0">
+      <ellipse cx="60" cy="104" rx="34" ry="7" fill="#bfe8cf"/>
+      <ellipse cx="58" cy="80" rx="30" ry="20" fill="#8f9aa8"/>
+      <circle cx="42" cy="60" r="20" fill="#9aa5b2"/>
+      <path d="M28 46 L24 28 L42 38 Z" fill="#9aa5b2"/><path d="M56 46 L60 28 L44 38 Z" fill="#9aa5b2"/>
+      <circle cx="36" cy="58" r="3.4" fill="#242a31"/><circle cx="48" cy="58" r="3.4" fill="#242a31"/>
+      <path d="M42 64 l-2 3 h4 Z" fill="#e26d5a"/>
+      <g style="transform-origin:86px 82px;animation:wig 0.5s ease-in-out infinite alternate">
+        <path d="M84 84 q22 -6 18 -30" stroke="#8f9aa8" stroke-width="11" fill="none" stroke-linecap="round"/>
+      </g>
+      <style>@keyframes wig{from{transform:rotate(-16deg)}to{transform:rotate(18deg)}}</style>
+    </svg>
+  </div>
+  <div data-anim="blink" data-label="眨眼卖萌" data-kind="gif">
+    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="background:#fdeef2">
+      <circle cx="60" cy="66" r="34" fill="#f7f7f9" stroke="#dcdce2" stroke-width="2"/>
+      <path d="M34 42 L28 18 L54 32 Z" fill="#f7f7f9" stroke="#dcdce2" stroke-width="2"/>
+      <path d="M86 42 L92 18 L66 32 Z" fill="#f7f7f9" stroke="#dcdce2" stroke-width="2"/>
+      <g style="animation:blink 2.2s steps(1,end) infinite">
+        <circle cx="47" cy="64" r="5" fill="#3a2b1f"/><circle cx="73" cy="64" r="5" fill="#3a2b1f"/>
+      </g>
+      <path d="M60 74 l-4 5 h8 Z" fill="#e26d5a"/>
+      <path d="M56 80 q4 5 8 0" stroke="#3a2b1f" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <circle cx="36" cy="74" r="5" fill="#ffc2cf" opacity=".7"/><circle cx="84" cy="74" r="5" fill="#ffc2cf" opacity=".7"/>
+      <style>@keyframes blink{0%,72%{opacity:1}76%,84%{opacity:0}88%{opacity:1}}</style>
+    </svg>
+  </div>
+</div>
+
+<div class="phone">
+
+  <!-- SECTION: welcome screen -->
+  <section id="welcome">
+    <div class="pawfield" id="pawField"></div>
+    <div class="catface" id="heroLoop">
+      <!-- SECTION: welcome logo fallback -->
+      <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="75" cy="86" r="46" fill="#ffb066"/>
+        <path d="M40 56 L30 22 L64 42 Z" fill="#ffb066"/><path d="M110 56 L120 22 L86 42 Z" fill="#ffb066"/>
+        <path d="M44 54 L38 32 L58 44 Z" fill="#ffd9b3"/><path d="M106 54 L112 32 L92 44 Z" fill="#ffd9b3"/>
+        <circle cx="58" cy="84" r="6.5" fill="#3a2b1f"/><circle cx="92" cy="84" r="6.5" fill="#3a2b1f"/>
+        <circle cx="60" cy="82" r="2" fill="#fff"/><circle cx="94" cy="82" r="2" fill="#fff"/>
+        <path d="M75 96 l-6 7 h12 Z" fill="#e26d5a"/>
+        <path d="M75 103 q-9 10 -18 4 M75 103 q9 10 18 4" stroke="#3a2b1f" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M30 92 h18 M30 102 h16 M120 92 h-18 M120 102 h-16" stroke="#f7d9b8" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <!-- SECTION: welcome logo loop（20 张小猫图轮播） -->
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/4c3bee835363de3c22c7f7633f35c48f.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/8b09a2a2b19d9b2ca17da0096e48673e.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/cca2e5f5427271a5f5268791260755b8.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/f5649af9e98e4bd3a81bbdcaa0c45710.png">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/6e94447a546a314d621421c5d2acd4a0.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/8bfd3c2f89c96c82c095f5cf4942450a.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/04563e7dd97f98ddcd8ab319a5a18ecb.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/4beed45fac5b2c34c80a6e3b3059d2f2.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/3d2b03da09603659817a36c3544c4d5d.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/84d07843f3d00a4285a4934f648b4e6e.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/43e6193df9dccdd2fcdc94eec284ff20.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/c12943918fc8f364b66b2a9c518c7e50.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/0e63c239052e3fa334b3daa35d7d9069.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/57962e5043fbb32ef072e9a6b397aecd.jpeg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/5c2539d820e3e5abfb45274a15b947b0.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/aebf9045240e6707095f44e71c275ff5.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/d654c1882fd00249bf0697b8905305c9.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/ce791bc04e8a65bf8abd363a72eef6d9.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/4a7524f56e324156642da90d6c28026c.jpg">
+      <img class="hero-img" alt="小猫照片" data-image="https://agent.qianwen.com/uploads/c24a34f64823b63400a072de483085f1.jpg">
+      <span class="hero-ring"></span>
+      <span class="hero-count" id="heroCount"></span>
+    </div>
+    <h1 class="wc-title">贝壳小猫</h1>
+    <p class="wc-sub">贝壳小猫 · 给每只小猫建一个表情包库（动图 / 照片 / 点赞评论）</p>
+    <button id="btnEnter">进入猫猫世界</button>
+    <p class="wc-tip" id="wcTip">小猫库存在云端 Supabase，所有人打开看到的是同一个猫猫世界</p>
+  </section>
+
+  <!-- SECTION: app shell -->
+  <main id="app" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column">
+    <header class="topbar">
+      <div class="tb-row">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+          <input id="q" type="search" autocomplete="off" placeholder="输入小猫名字或别名检索">
+        </label>
+      </div>
+      <div class="tb-row" style="margin-top:10px">
+        <button class="newbtn" id="btnNew"><span class="plus">+</span><span class="cap">新建小猫</span></button>
+        <div style="flex:1;min-width:0"><div style="font-size:12.5px;color:var(--ink3)"><span class="dot" id="tipDot"></span><span id="tipTx">等待连接云端…</span></div><div style="font-size:12px;color:var(--ink3)" id="tipSub">按主名或别名检索小猫的表情包</div></div>
+      </div>
+    </header>
+
+    <!-- SECTION: cloud banner -->
+    <div class="banner hidden" id="banner"></div>
+
+    <!-- SECTION: feed pane -->
+    <div class="feed" id="feedPane"></div>
+
+    <!-- SECTION: me pane -->
+    <div class="me-wrap hidden" id="mePane">
+      <div class="me-card">
+        <div class="avatar xl" id="meAv"></div>
+        <div class="me-info">
+          <div class="me-nm" id="meName">铲屎官</div>
+          <div class="me-sub">点击头像可更换照片</div>
+          <div style="margin-top:10px"><button class="btn warm" id="btnEditMe" style="height:40px;font-size:14.5px">设置头像与名字</button></div>
+        </div>
+      </div>
+      <div class="stats" id="meStats"></div>
+      <div class="sec">
+        <div class="sec-h">我的小猫库</div>
+        <div id="meList"></div>
+      </div>
+      <div class="sec">
+        <div class="sec-h">云端连接</div>
+        <div class="row"><div class="k">当前状态</div><div class="v" id="cloudState">检测中…</div></div>
+        <div class="field"><label>Project URL</label><input id="cfgUrl" type="text" autocomplete="off" placeholder="https://xxxx.supabase.co"></div>
+        <div class="field"><label>Publishable / anon key</label><input id="cfgKey" type="text" autocomplete="off" placeholder="sb_publishable_...">
+        <div class="hint">页面里已内置一份配置；这里改了只影响你自己这台设备，不会动别人的页面。</div></div>
+        <div class="row" style="flex-wrap:wrap">
+          <button class="btn" id="btnSaveCfg" style="flex:1;min-width:130px;width:auto;height:44px;font-size:14px">保存并重连</button>
+          <button class="btn ghost" id="btnRefresh" style="flex:1;min-width:130px;width:auto;height:44px;font-size:14px">重新载入云端数据</button>
+        </div>
+      </div>
+        <div class="row" style="flex-wrap:wrap">
+          <button class="btn ghost" id="btnReload" style="flex:1;min-width:130px;width:auto;height:44px;font-size:14px">重置为示例数据</button>
+          <button class="btn danger" id="btnClear" style="flex:1;min-width:130px;width:auto;height:44px;font-size:14px">清空全部数据</button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="tabbar">
+      <button class="tab on" data-tab="feed">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"/><path d="M6 10v9h12v-9"/></svg>
+        <span>使用界面</span>
+      </button>
+      <button class="tab" data-tab="me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.5-3.6 4.3-5 7.5-5s6 1.4 7.5 5"/></svg>
+        <span>用户界面</span>
+      </button>
+    </nav>
+  </main>
+</div>
+
+<!-- SECTION: modal root -->
+<div id="modalRoot"></div>
+<div id="lightbox" class="lightbox hidden"></div>
+
+<!-- SECTION: templates -->
+<template id="tplPost">
+  <article class="post">
+    <div class="post-hd">
+      <button class="avatar" data-open-card><span class="ini"></span><img alt="小猫头像"></button>
+      <div class="who">
+        <div class="nm"><span data-name></span><span class="alias" data-alias></span></div>
+        <div class="sub" data-sub></div>
+      </div>
+    </div>
+    <div class="post-body">
+      <div class="grid" data-grid></div>
+    </div>
+    <div class="post-ft">
+      <button class="act" data-like>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.6-7-9.6A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.4c0 5-7 9.6-7 9.6Z"/></svg>
+        <span data-liketx>点赞</span>
+      </button>
+      <button class="act" data-comment>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 12a7 7 0 0 1-7 7H9l-5 3 1.4-4.2A7 7 0 1 1 20 12Z"/></svg>
+        <span data-cttx>评论</span>
+      </button>
+      <button class="act hot" data-add>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        <span>新增表情包</span>
+      </button>
+    </div>
+    <div class="comments hidden" data-cbox></div>
+  </article>
+</template>
+
+<template id="tplSticker">
+  <figure class="st" data-st>
+    <span class="fb">🐾</span>
+    <img alt="表情包">
+    <span class="badge"></span>
+    <span class="lab"></span>
+  </figure>
+</template>
+
+<template id="tplComment">
+  <div class="cm">
+    <div class="cm-av"><span class="ini"></span><img alt=""></div>
+    <div class="cm-bd">
+      <div class="cm-nm"></div>
+      <div class="cm-tx"></div>
+      <div class="st cm-st hidden" data-st><span class="fb"></span><img alt="评论表情"><span class="badge"></span><span class="lab"></span></div>
+      <div class="cm-tm"></div>
+    </div>
+  </div>
+</template>
+
+<template id="tplUplItem">
+  <div class="pv">
+    <span class="fb">🐾</span><img alt="待上传表情包">
+    <button class="rm" title="移除">×</button>
+    <span class="cap"></span>
+  </div>
+</template>
+
+<script>
+/* SECTION: storage & config */
+var CFG_DEFAULT = {
+  url: "https://irfirfkpdxeakrglljij.supabase.co",
+  key: ["sb_pub","lishable","_vYKV_","ZPttO7mAK1r3TCrsQ_","dl9yirkX"].join(""),
+  bucket: "catpic"
+};
+var CFG_LS = "catmo.cloud.cfg.v2";
+var USER_LS = "catmo.user.v2";
+var cfg = CFG_DEFAULT;
+try {
+  var saved = JSON.parse(localStorage.getItem(CFG_LS) || "null");
+  if (saved && saved.url) cfg = { url: saved.url, key: saved.key || CFG_DEFAULT.key, bucket: saved.bucket || CFG_DEFAULT.bucket };
+} catch (e) {}
+
+var ANON_ID = localStorage.getItem("catmo.anon");
+if (!ANON_ID) {
+  ANON_ID = "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  localStorage.setItem("catmo.anon", ANON_ID);
+}
+var user = { name: "铲屎官本人", avatar: "" };
+try { var su = JSON.parse(localStorage.getItem(USER_LS) || "null"); if (su && su.name) user = su; } catch (e) {}
+function saveUser(){ try { localStorage.setItem(USER_LS, JSON.stringify(user)); } catch (e) {} }
+
+var MODEL = { cats: [], byId: {} };
+var tab = "feed", loading = false, cloudOK = false, pollTimer = null;
+
+function $(s, r){ return (r || document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+function el(tag, cls){ var e = document.createElement(tag); if (cls) e.className = cls; return e; }
+function uid(p){ return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+
+var toastTimer = null;
+function toast(msg){
+  var t = $("#toast");
+  if (!t) { t = el("div"); t.id = "toast"; document.body.appendChild(t); }
+  t.textContent = msg; t.style.opacity = "1";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.style.opacity = "0"; }, 2200);
+}
+function ago(ts){
+  var d = Date.now() - ts;
+  if (d < 60000) return "刚刚";
+  if (d < 3600000) return Math.floor(d / 60000) + " 分钟前";
+  if (d < 86400000) return Math.floor(d / 3600000) + " 小时前";
+  return Math.floor(d / 86400000) + " 天前";
+}
+function tsOf(s){ return s ? new Date(s).getTime() : Date.now(); }
+
+/* SECTION: cloud api */
+function apiHeaders(json){
+  var h = { apikey: cfg.key, Authorization: "***" + cfg.key };
+  if (json) h["Content-Type"] = "application/json";
+  return h;
+}
+function fail(msg, code){ var e = new Error(msg); e.code = code; return e; }
+function cfgProblem(){
+  if (!/^[\x20-\x7E]+$/.test(cfg.key)) return "配置里的密钥含中文或不可见字符，请用控制台里的复制按钮重新复制";
+  if (!/^https:\/\/.+\.supabase\.co$/.test(cfg.url)) return "Project URL 格式不对，应形如 https://xxxx.supabase.co";
+  return "";
+}
+function api(path, opt){
+  var bad = cfgProblem();
+  if (bad) return Promise.reject(fail(bad, 0));
+  opt = opt || {};
+  var h = apiHeaders(!!opt.json);
+  if (opt.headers) for (var k in opt.headers) h[k] = opt.headers[k];
+  return fetch(cfg.url + path, {
+    method: opt.method || "GET",
+    headers: h,
+    body: opt.body || null,
+    cache: "no-store"
+  }).then(function (r) {
+    if (r.status === 401) return r.json().catch(function(){ return {}; }).then(function (b) {
+      throw fail((b && b.message) || "API key 无效或权限不足", 401);
+    });
+    if (r.status === 404) return r.json().catch(function(){ return {}; }).then(function (b) {
+      throw fail((b && (b.message || b.hint)) || "找不到对应的表", 404);
+    });
+    if (r.status === 204) return null;
+    if (!r.ok) return r.json().catch(function(){ return {}; }).then(function (b) {
+      throw fail((b && (b.message || b.error)) || ("请求失败 HTTP " + r.status), r.status);
+    });
+    return r.json();
+  });
+}
+
+function loadAll(){
+  if (loading) return Promise.resolve();
+  loading = true;
+  setCloud("busy", "正在载入云端数据…");
+  return Promise.all([
+    api("/rest/v1/cats?select=*&order=created_at.desc"),
+    api("/rest/v1/stickers?select=*&order=created_at.asc"),
+    api("/rest/v1/comments?select=*&order=created_at.asc"),
+    api("/rest/v1/likes?select=cat_id,anon_id")
+  ]).then(function (res) {
+    var cats = res[0] || [], st = res[1] || [], cm = res[2] || [], lk = res[3] || [];
+    MODEL.byId = {};
+    MODEL.cats = cats.map(function (c) {
+      var o = {
+        id: c.id, name: c.name, alias: c.aliases || [], avatar: c.avatar_url || "",
+        age: c.age || "", gender: c.gender || "", weight: c.weight || "", intro: c.intro || "",
+        owner: c.owner_name || "", ts: tsOf(c.created_at), stickers: [], comments: [], likes: [], liked: false
+      };
+      MODEL.byId[c.id] = o; return o;
+    });
+    st.forEach(function (s) { var c = MODEL.byId[s.cat_id]; if (c) c.stickers.push({ id: s.id, kind: s.kind, label: s.label, url: s.url }); });
+    cm.forEach(function (m) { var c = MODEL.byId[m.cat_id]; if (c) c.comments.push({ id: m.id, name: m.author_name, avatar: m.author_avatar, text: m.body, stickerId: m.sticker_id || "", ts: tsOf(m.created_at) }); });
+    lk.forEach(function (l) { var c = MODEL.byId[l.cat_id]; if (c) { c.likes.push(l.anon_id); if (l.anon_id === ANON_ID) c.liked = true; } });
+    MODEL.cats.forEach(function (c) { c.stickers.sort(function (a, b) { return a.id < b.id ? -1 : 1; }); });
+    cloudOK = true;
+    setCloud("ok", "云端已连接 · " + MODEL.cats.length + " 只小猫");
+    hideBanner();
+    loading = false;
+    render();
+    return MODEL.cats.length;
+  }).catch(function (err) {
+    cloudOK = false; loading = false;
+    setCloud("bad", "云端未连接");
+    showBanner(err && err.message ? err.message : "云端连接失败", !!(err && err.code === 401));
+    render();
+  });
+}
+
+function setCloud(kind, text){
+  var d = $("#tipDot");
+  if (d) { d.className = "dot " + (kind === "ok" ? "ok" : kind === "bad" ? "bad" : "busy"); }
+  var t = $("#tipTx");
+  if (t) t.textContent = text;
+  var cs = $("#cloudState");
+  if (cs) cs.innerHTML = "";
+  if (cs) {
+    var dot = el("span", "dot " + (kind === "ok" ? "ok" : kind === "bad" ? "bad" : "busy"));
+    cs.appendChild(dot);
+    cs.appendChild(document.createTextNode(text));
+  }
+}
+function showBanner(msg, isKeyIssue){
+  var b = $("#banner");
+  if (!b) return;
+  b.classList.remove("hidden");
+  b.innerHTML = "";
+  var tx = el("div");
+  tx.textContent = msg + (isKeyIssue ? "（多半是 publishable key 复制不完整，重新复制粘贴即可）" : "");
+  var rt = el("button"); rt.textContent = "重试";
+  rt.addEventListener("click", function(){ loadAll(); });
+  var cf = el("button"); cf.textContent = "改密钥";
+  cf.addEventListener("click", function(){ switchTab("me"); setTimeout(function(){ var i = $("#cfgKey"); if (i) i.focus(); }, 200); });
+  b.appendChild(tx); b.appendChild(cf); b.appendChild(rt);
+}
+function hideBanner(){ var b = $("#banner"); if (b) b.classList.add("hidden"); }
+
+function needCloud(){
+  if (cloudOK) return true;
+  toast("云端还没连上，先看一下顶部提示");
+  return false;
+}
+
+/* SECTION: upload */
+function pickFile(accept, multiple){
+  var inp = el("input");
+  inp.type = "file"; inp.accept = accept || "image/*";
+  if (multiple) inp.multiple = true;
+  inp.style.cssText = "position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0";
+  document.body.appendChild(inp);
+  inp.addEventListener("change", function(){ setTimeout(function(){ if (inp.parentNode) inp.parentNode.removeChild(inp); }, 80); });
+  return inp;
+}
+function fileToBlob(file){
+  return new Promise(function (resolve) {
+    var isGif = file.type === "image/gif" || /\.gif$/i.test(file.name);
+    if (isGif) { resolve({ blob: file, mime: "image/gif", kind: "gif" }); return; }
+    var fr = new FileReader();
+    fr.onload = function () {
+      var im = new Image();
+      im.onerror = function(){ resolve({ blob: file, mime: file.type || "image/jpeg", kind: "photo" }); };
+      im.onload = function () {
+        var max = 720, w = im.naturalWidth || 720, h = im.naturalHeight || 720;
+        var sc = Math.min(1, max / Math.max(w, h));
+        var cv = el("canvas"); cv.width = Math.max(1, Math.round(w * sc)); cv.height = Math.max(1, Math.round(h * sc));
+        var cx = cv.getContext("2d"); cx.fillStyle = "#fff"; cx.fillRect(0, 0, cv.width, cv.height);
+        cx.drawImage(im, 0, 0, cv.width, cv.height);
+        var isPng = file.type === "image/png";
+        cv.toBlob(function (b) {
+          resolve({ blob: b || file, mime: isPng ? "image/png" : "image/jpeg", kind: "photo" });
+        }, isPng ? "image/png" : "image/jpeg", 0.85);
+      };
+      im.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  });
+}
+function uploadFile(file){
+  return fileToBlob(file).then(function (r) {
+    var ext = r.kind === "gif" ? "gif" : (r.mime === "image/png" ? "png" : "jpg");
+    var key = Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 7) + "." + ext;
+    return fetch(cfg.url + "/storage/v1/object/" + cfg.bucket + "/" + key, {
+      method: "POST",
+      headers: { apikey: cfg.key, Authorization: "***" + cfg.key, "Content-Type": r.mime, "x-upsert": "false" },
+      body: r.blob
+    }).then(function (res) {
+      if (!res.ok) return res.json().catch(function(){ return {}; }).then(function (b) {
+        throw fail((b && (b.error || b.message)) || ("图片上传失败 HTTP " + res.status), res.status);
+      });
+      return res.json();
+    }).then(function () {
+      return { url: cfg.url + "/storage/v1/object/public/" + cfg.bucket + "/" + key, kind: r.kind };
+    });
+  });
+}
+
+/* SECTION: mutations */
+function createCat(draft, stickers){
+  return api("/rest/v1/cats", {
+    method: "POST", json: true,
+    headers: { Prefer: "return=representation" },
+    body: JSON.stringify([{
+      name: draft.name, aliases: draft.aliases, avatar_url: draft.avatar,
+      age: draft.age || "", gender: draft.gender || "", weight: draft.weight || "",
+      intro: draft.intro || "", owner_name: user.name
+    }])
+  }).then(function (rows) {
+    var cat = rows && rows[0];
+    if (!cat) throw fail("小猫没有被保存", 500);
+    if (!stickers.length) return cat.id;
+    return api("/rest/v1/stickers", {
+      method: "POST", json: true,
+      body: JSON.stringify(stickers.map(function (s) {
+        return { cat_id: cat.id, kind: s.kind, label: s.label || (s.kind === "gif" ? "动图" : "照片"), url: s.url };
+      }))
+    }).then(function(){ return cat.id; });
+  });
+}
+function addStickers(catId, stickers){
+  return api("/rest/v1/stickers", {
+    method: "POST", json: true,
+    body: JSON.stringify(stickers.map(function (s) {
+      return { cat_id: catId, kind: s.kind, label: s.label || (s.kind === "gif" ? "动图" : "照片"), url: s.url };
+    }))
+  });
+}
+function patchCat(id, body){
+  return api("/rest/v1/cats?id=eq." + encodeURIComponent(id), {
+    method: "PATCH", json: true,
+    headers: { Prefer: "return=representation" },
+    body: JSON.stringify(body)
+  });
+}
+function removeCat(id){
+  return api("/rest/v1/cats?id=eq." + encodeURIComponent(id), { method: "DELETE" });
+}
+function addComment(catId, m){
+  return api("/rest/v1/comments", {
+    method: "POST", json: true,
+    body: JSON.stringify([{ cat_id: catId, author_name: user.name, author_avatar: user.avatar, body: m.text, sticker_id: m.stickerId || null }])
+  });
+}
+function likeCat(catId){
+  return api("/rest/v1/likes", { method: "POST", json: true, body: JSON.stringify({ cat_id: catId, anon_id: ANON_ID }) })
+    .catch(function (e) { if (e.code === 409) return null; throw e; });
+}
+function unlikeCat(catId){
+  return api("/rest/v1/likes?cat_id=eq." + encodeURIComponent(catId) + "&anon_id=eq." + encodeURIComponent(ANON_ID), { method: "DELETE" });
+}
+
+/* SECTION: render */
+function setAvatar(box, cat, sizeCls){
+  box.className = "avatar" + (sizeCls ? " " + sizeCls : "");
+  var ini = box.querySelector(".ini"), img = box.querySelector("img");
+  if (ini) { ini.textContent = (cat.name || "🐱").slice(0, 1); ini.style.display = ""; }
+  if (!img) return;
+  if (!cat.avatar) { img.classList.add("hidden"); img.removeAttribute("src"); return; }
+  if (ini) ini.style.display = "none";
+  img.dataset.image = cat.avatar;
+  img.onerror = function () { img.classList.add("hidden"); if (ini) ini.style.display = ""; };
+  img.onload = function () { img.classList.remove("hidden"); };
+  img.src = img.dataset.image;
+}
+function stickerNode(s){
+  var n = $("#tplSticker").content.firstElementChild.cloneNode(true);
+  var img = n.querySelector("img"), fb = n.querySelector(".fb"), bd = n.querySelector(".badge"), lab = n.querySelector(".lab");
+  img.dataset.image = s.url || "";
+  img.onerror = function () { img.classList.add("hidden"); fb.classList.remove("hidden"); };
+  img.onload = function () { img.classList.remove("hidden"); fb.classList.add("hidden"); };
+  if (s.url) img.src = img.dataset.image; else img.classList.add("hidden");
+  bd.textContent = s.kind === "gif" ? "动图" : "照片";
+  if (s.kind === "gif") bd.classList.add("gif");
+  lab.textContent = s.label || (s.kind === "gif" ? "动图" : "照片");
+  n.addEventListener("click", function () { openLightbox(s); });
+  return n;
+}
+function openLightbox(s){
+  var box = $("#lightbox");
+  box.innerHTML = "";
+  var fr = el("div", "frame");
+  var im = el("img"); im.alt = s.label || "表情包预览";
+  im.dataset.image = s.url || "";
+  im.onerror = function(){ im.remove(); };
+  if (s.url) im.src = im.dataset.image;
+  fr.appendChild(im);
+  var cap = el("div", "cap"); cap.textContent = s.label || "";
+  var tip = el("div", "tip"); tip.textContent = (s.kind === "gif" ? "动图" : "照片") + " · 长按或截图保存（点击任意处关闭）";
+  box.appendChild(fr); box.appendChild(cap); box.appendChild(tip);
+  box.classList.remove("hidden");
+  box.onclick = function () { box.classList.add("hidden"); box.innerHTML = ""; };
+}
+function render(){ if (tab === "me") { renderMe(); return; } renderFeed(); }
+
+function renderFeed(){
+  var kw = ($("#q").value || "").trim().toLowerCase();
+  var feed = $("#feedPane");
+  feed.innerHTML = "";
+  if (loading && !MODEL.cats.length) {
+    var sk = el("div", "skel"); sk.textContent = "正在从云端载入小猫库…"; feed.appendChild(sk); return;
+  }
+  var list = MODEL.cats.filter(function (c) {
+    if (!kw) return true;
+    if (c.name.toLowerCase().indexOf(kw) >= 0) return true;
+    return (c.alias || []).some(function (a) { return a.toLowerCase().indexOf(kw) >= 0; });
+  });
+  var total = MODEL.cats.reduce(function (n, c) { return n + c.stickers.length; }, 0);
+  if (cloudOK) {
+    var tip = $("#tipTx");
+    if (tip && !kw) tip.textContent = "云端已连接 · " + MODEL.cats.length + " 只小猫 · " + total + " 个表情包";
+  }
+  if (kw) {
+    var line = $("#tipSub");
+    if (line) line.textContent = list.length ? "找到 " + list.length + " 只小猫" : "没有匹配的小猫，换个名字试试";
+  } else {
+    var line2 = $("#tipSub");
+    if (line2) line2.textContent = "数据保存在云端 Supabase，所有人共用同一个库";
+  }
+  if (!MODEL.cats.length) { feed.appendChild(emptyBox("云端还没有小猫", "点上方「＋ 新建小猫」建第一只")); return; }
+  if (!list.length) { feed.appendChild(emptyBox("没找到「" + $("#q").value + "」", "主名和别名都能检索")); return; }
+  list.forEach(function (c) { feed.appendChild(postNode(c)); });
+}
+function emptyBox(t, s){
+  var e = el("div", "empty");
+  var b = el("div", "big"); b.textContent = "🐱";
+  var h = el("div"); var bb = el("b"); bb.textContent = t; h.appendChild(bb);
+  var p = el("div"); p.style.marginTop = "6px"; p.textContent = s;
+  e.appendChild(b); e.appendChild(h); e.appendChild(p);
+  return e;
+}
+
+function postNode(c){
+  var n = $("#tplPost").content.firstElementChild.cloneNode(true);
+  var av = n.querySelector("[data-open-card]");
+  setAvatar(av, c);
+  n.querySelector("[data-name]").textContent = c.name;
+  var al = n.querySelector("[data-alias]");
+  if (c.alias && c.alias.length) al.textContent = "别名 " + c.alias.join(" / "); else al.remove();
+  var info = [];
+  if (c.age) info.push(c.age);
+  if (c.gender) info.push(c.gender);
+  if (c.weight) info.push(c.weight);
+  n.querySelector("[data-sub]").textContent = (info.length ? info.join(" · ") + " · " : "") + ago(c.ts) + " 发布 · " + c.stickers.length + " 个表情包" + (c.owner ? " · " + c.owner + " 建" : "");
+
+  var grid = n.querySelector("[data-grid]");
+  if (!c.stickers.length) {
+    var z = el("div", "zone-empty"); z.style.gridColumn = "1/-1"; z.textContent = "还没有表情包，点下面「新增表情包」上传第一张";
+    grid.appendChild(z);
+  } else c.stickers.forEach(function (s) { grid.appendChild(stickerNode(s)); });
+
+  var likeBtn = n.querySelector("[data-like]"), likeTx = n.querySelector("[data-liketx]");
+  function paintLike(){
+    likeBtn.classList.toggle("on", !!c.liked);
+    likeTx.textContent = "点赞" + (c.likes.length ? " " + c.likes.length : "");
+  }
+  paintLike();
+  likeBtn.addEventListener("click", function (ev) {
+    if (!needCloud()) return;
+    var next = !c.liked;
+    c.liked = next; c.likes.push(ANON_ID); if (!next) c.likes = [];
+    paintLike();
+    likeBtn.classList.add("pop"); setTimeout(function(){ likeBtn.classList.remove("pop"); }, 340);
+    if (next) {
+      var h = el("span", "heart"); h.textContent = "❤️";
+      h.style.left = (ev.offsetX || 40) + "px"; h.style.top = (ev.offsetY || 20) + "px";
+      likeBtn.style.position = "relative"; likeBtn.appendChild(h);
+      setTimeout(function () { h.remove(); }, 700);
+      likeCat(c.id).catch(function (e) { c.liked = false; paintLike(); toast("点赞没存上：" + e.message); });
+    } else {
+      unlikeCat(c.id).catch(function (e) { c.liked = true; paintLike(); toast("取消点赞失败：" + e.message); });
+    }
+  });
+
+  var cbox = n.querySelector("[data-cbox]");
+  var cBtn = n.querySelector("[data-comment]"), cTx = n.querySelector("[data-cttx]");
+  function paintC(){ cTx.textContent = "评论" + (c.comments.length ? " " + c.comments.length : ""); }
+  paintC();
+  function paintCm(){
+    cbox.innerHTML = "";
+    c.comments.forEach(function (m) { cbox.appendChild(commentNode(m, c)); });
+    var f = el("div", "cform");
+    var inp = el("input"); inp.type = "text"; inp.placeholder = "说点什么…";
+    var send = el("button"); send.textContent = "发送";
+    send.addEventListener("click", function () {
+      var tx = inp.value.trim();
+      if (!tx) { toast("先写点内容"); return; }
+      if (!needCloud()) return;
+      inp.disabled = true; send.textContent = "发送中";
+      addComment(c.id, { text: tx }).then(function () {
+        return loadAll();
+      }).catch(function (e) { toast("评论失败：" + e.message); inp.disabled = false; send.textContent = "发送"; });
+    });
+    inp.addEventListener("keydown", function (e) { if (e.key === "Enter") send.click(); });
+    f.appendChild(inp); f.appendChild(send);
+    cbox.appendChild(f);
+  }
+  paintCm();
+  cBtn.addEventListener("click", function () {
+    cbox.classList.toggle("hidden");
+    if (!cbox.classList.contains("hidden")) { var i = cbox.querySelector("input"); if (i) i.focus(); }
+  });
+  n.querySelector("[data-add]").addEventListener("click", function () { openUpload(c); });
+  av.addEventListener("click", function () { openCard(c); });
+  return n;
+}
+function commentNode(m, cat){
+  var n = $("#tplComment").content.firstElementChild.cloneNode(true);
+  var av = n.querySelector(".cm-av"), ini = av.querySelector(".ini"), im = av.querySelector("img");
+  ini.textContent = (m.name || "客").slice(0, 1);
+  if (m.avatar) { ini.style.display = "none"; im.dataset.image = m.avatar; im.onerror = function(){ im.classList.add("hidden"); ini.style.display = ""; }; im.src = im.dataset.image; }
+  else im.classList.add("hidden");
+  n.querySelector(".cm-nm").textContent = m.name || "铲屎官";
+  n.querySelector(".cm-tx").textContent = m.text || "";
+  n.querySelector(".cm-tm").textContent = ago(m.ts);
+  var stEl = n.querySelector("[data-st]");
+  var picked = m.stickerId ? cat.stickers.filter(function (s) { return s.id === m.stickerId; })[0] : null;
+  if (picked) { stEl.classList.remove("hidden"); stEl.innerHTML = ""; stEl.appendChild(stickerNode(picked)); }
+  return n;
+}
+
+/* SECTION: uploader（云端版：文件 → 压缩 → 传到 Storage） */
+function uploader(onReady){
+  var wrap = el("div");
+  var zones = { gif: [], photo: [] };
+  ["gif", "photo"].forEach(function (kind) {
+    var box = el("div", "upl");
+    var h = el("div", "upl-h");
+    var b = el("b"); b.textContent = kind === "gif" ? "动图" : "照片";
+    var cnt = el("span", "n"); cnt.textContent = "0 个";
+    var add = el("button", "add"); add.textContent = "+ 添加" + (kind === "gif" ? "动图" : "照片");
+    h.appendChild(b); h.appendChild(cnt); h.appendChild(add);
+    var grid = el("div", "pv-grid");
+    var em = el("div", "zone-empty");
+    em.textContent = kind === "gif" ? "上传 GIF / APNG，原样保留动画帧" : "上传 JPG / PNG / WEBP，会自动压到 720px";
+    grid.appendChild(em);
+    box.appendChild(h); box.appendChild(grid); wrap.appendChild(box);
+
+    function refresh(){
+      cnt.textContent = zones[kind].length + " 个";
+      $$(".pv", grid).forEach(function (x) { x.remove(); });
+      zones[kind].forEach(function (item, idx) {
+        var pv = $("#tplUplItem").content.firstElementChild.cloneNode(true);
+        var im = pv.querySelector("img"), fb = pv.querySelector(".fb"), cap = pv.querySelector(".cap");
+        if (item.url) { im.dataset.image = item.url; im.onerror = function(){ fb.classList.remove("hidden"); }; im.src = item.url; }
+        var lab = el("input");
+        lab.type = "text"; lab.value = item.label || ""; lab.placeholder = "表情名字";
+        lab.style.cssText = "position:absolute;left:26px;right:26px;bottom:3px;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:11px;border-radius:6px;padding:3px 5px;text-align:center";
+        lab.addEventListener("input", function () { item.label = lab.value; });
+        pv.appendChild(lab);
+        cap.textContent = kind === "gif" ? "动图" : "照片";
+        cap.style.cssText = "left:auto;right:2px;top:2px;bottom:auto;background:rgba(255,138,76,.92);border-radius:5px;padding:1px 5px;width:auto";
+        pv.querySelector(".rm").addEventListener("click", function () { zones[kind].splice(idx, 1); refresh(); });
+        grid.appendChild(pv);
+      });
+      em.classList.toggle("hidden", zones[kind].length > 0);
+    }
+    add.addEventListener("click", function () {
+      if (!needCloud()) return;
+      var inp = pickFile(kind === "gif" ? "image/gif,image/apng,image/webp,.gif,.apng" : "image/png,image/jpeg,image/webp,.jpg,.jpeg,.png,.webp", true);
+      inp.addEventListener("change", function () {
+        var fs = Array.prototype.slice.call(inp.files || []);
+        if (!fs.length) return;
+        var busy = el("div", "mini"); busy.innerHTML = "";
+        busy.appendChild(el("span", "spin")); busy.appendChild(document.createTextNode(" 正在上传 " + fs.length + " 张…"));
+        grid.appendChild(busy);
+        add.textContent = "上传中…"; add.disabled = true;
+        Promise.all(fs.map(function (f) {
+          return uploadFile(f).then(function (r) {
+            var k = r.kind === "gif" ? "gif" : "photo";
+            zones[k].push({ label: f.name.replace(/\.[a-z0-9]+$/i, "").slice(0, 12), url: r.url, kind: k });
+            if (k !== kind) toast("「" + f.name + "」看起来是" + (k === "gif" ? "动图" : "照片") + "，已自动放进对应栏");
+          });
+        })).then(function () {
+          busy.remove(); add.textContent = "+ 添加" + (kind === "gif" ? "动图" : "照片"); add.disabled = false; refresh();
+        }).catch(function (e) {
+          busy.remove(); add.textContent = "+ 添加" + (kind === "gif" ? "动图" : "照片"); add.disabled = false;
+          toast("有图片上传失败：" + (e.message || "请重试")); refresh();
+        });
+      });
+      inp.click();
+    });
+    refresh();
+  });
+  onReady(zones);
+  return wrap;
+}
+
+/* SECTION: modal helper */
+function openModal(title, buildFn){
+  var root = $("#modalRoot");
+  root.innerHTML = "";
+  var mask = el("div", "mask");
+  var m = el("div", "modal");
+  var hd = el("div", "m-hd");
+  var tt = el("div", "m-tt"); tt.textContent = title;
+  var x = el("button", "m-x"); x.textContent = "×"; x.setAttribute("aria-label", "关闭");
+  hd.appendChild(tt); hd.appendChild(x);
+  var bd = el("div", "m-bd");
+  m.appendChild(hd); m.appendChild(bd);
+  var foot = el("div", "m-ft");
+  m.appendChild(foot);
+  mask.appendChild(m); root.appendChild(mask);
+  function close(){ root.innerHTML = ""; }
+  x.addEventListener("click", close);
+  mask.addEventListener("click", function (e) { if (e.target === mask) close(); });
+  buildFn(bd, foot, close, m);
+}
+
+/* SECTION: create cat */
+function openCreate(){
+  openModal("新建小猫表情包库", function (bd, foot, close, m){
+    var draft = { name: "", aliasRaw: "", aliases: [], avatar: "", age: "", gender: "", weight: "", intro: "" };
+    var steps = el("div", "steps"); var s1 = el("div", "step on"), s2 = el("div", "step");
+    steps.appendChild(s1); steps.appendChild(s2);
+    var scap = el("div", "step-cap"); scap.textContent = "第 1 步 / 共 2 步：填写小猫信息卡";
+    m.insertBefore(steps, bd); m.insertBefore(scap, bd);
+    var p1 = el("div"), p2 = el("div", "hidden");
+    bd.appendChild(p1); bd.appendChild(p2);
+
+    var hd = el("div"); hd.style.cssText = "display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px";
+    var av = el("div", "avatar lg"); av.appendChild(el("span", "ini")); av.appendChild(el("img"));
+    av.querySelector(".ini").textContent = "🐱";
+    var right = el("div"); right.style.cssText = "flex:1;min-width:0";
+    var t1 = el("div"); t1.style.cssText = "font-weight:700"; t1.textContent = "小猫头像（必填）";
+    var t2 = el("div"); t2.className = "hint"; t2.textContent = "选完会直接传到云端图片库，别人也能看到这张头像";
+    var pick = el("button"); pick.textContent = "选择头像"; pick.className = "chip"; pick.style.marginTop = "8px";
+    right.appendChild(t1); right.appendChild(t2); right.appendChild(pick);
+    hd.appendChild(av); hd.appendChild(right); p1.appendChild(hd);
+    pick.addEventListener("click", function () {
+      if (!needCloud()) return;
+      var inp = pickFile("image/*");
+      inp.addEventListener("change", function () {
+        var f = inp.files && inp.files[0]; if (!f) return;
+        pick.textContent = "上传中…"; pick.disabled = true;
+        uploadFile(f).then(function (r) {
+          draft.avatar = r.url;
+          setAvatar(av, { name: draft.name || "🐱", avatar: r.url });
+          pick.textContent = "换一张头像"; pick.disabled = false;
+        }).catch(function (e) { pick.textContent = "选择头像"; pick.disabled = false; toast("头像上传失败：" + e.message); });
+      });
+      inp.click();
+    });
+
+    function field(label, ph, key, req){
+      var f = el("div", "field");
+      var l = el("label"); l.textContent = label;
+      if (req) { var r = el("span", "req"); r.textContent = " *"; l.appendChild(r); }
+      var inp = el("input"); inp.type = "text"; inp.placeholder = ph || "";
+      inp.addEventListener("input", function () {
+        draft[key] = inp.value.trim();
+        if (key === "name") av.querySelector(".ini").textContent = draft.name.slice(0, 1) || "🐱";
+      });
+      f.appendChild(l); f.appendChild(inp); p1.appendChild(f);
+      return inp;
+    }
+    field("主名", "例如：奶糖", "name", true);
+    var fa = field("别名", "多个别名用空格或逗号分开", "aliasRaw");
+    var ah = el("div", "hint"); ah.textContent = "别名会显示在名字旁边，检索时也能搜到（可留空）";
+    fa.parentNode.appendChild(ah);
+    field("年龄", "例如：2岁", "age");
+    field("体重", "例如：6.4kg", "weight");
+    var fg = el("div", "field");
+    var lg = el("label"); lg.textContent = "性别";
+    var sel = el("select");
+    [["", "不填"], ["弟弟", "弟弟"], ["妹妹", "妹妹"], ["不确定", "不确定"]].forEach(function (o) {
+      var op = el("option"); op.value = o[0]; op.textContent = o[1]; sel.appendChild(op);
+    });
+    sel.addEventListener("change", function () { draft.gender = sel.value; });
+    fg.appendChild(lg); fg.appendChild(sel); p1.appendChild(fg);
+    field("一句话介绍", "例如：看见罐头就走不动路", "intro");
+
+    var got = { zones: null };
+    p2.appendChild(uploader(function (z) { got.zones = z; }));
+    var tip2 = el("div", "hint"); tip2.style.marginTop = "10px";
+    tip2.textContent = "图片会存进云端图片桶，所有人打开都能看到；创建后还能随时点「新增表情包」继续加。";
+    p2.appendChild(tip2);
+
+    function go(step){
+      p1.classList.toggle("hidden", step !== 1);
+      p2.classList.toggle("hidden", step !== 2);
+      scap.textContent = step === 1 ? "第 1 步 / 共 2 步：填写小猫信息卡" : "第 2 步 / 共 2 步：上传小猫表情包（动图 / 照片）";
+      foot.innerHTML = "";
+      if (step === 1) {
+        var b = el("button", "btn warm"); b.textContent = "下一步：上传表情包";
+        b.addEventListener("click", function () {
+          if (!draft.name) { toast("主名必须填写"); return; }
+          draft.aliases = (draft.aliasRaw || "").split(/[\s,，、/]+/).filter(Boolean).slice(0, 4);
+          go(2);
+        });
+        foot.appendChild(b);
+      } else {
+        var row = el("div", "btn-row");
+        var back = el("button", "btn ghost"); back.textContent = "返回改信息";
+        back.addEventListener("click", function () { go(1); });
+        var done = el("button", "btn"); done.textContent = "完成创建";
+        done.addEventListener("click", function () {
+          if (!needCloud()) return;
+          var list = got.zones.gif.concat(got.zones.photo);
+          if (!draft.avatar) { toast("头像还没上传"); go(1); return; }
+          done.textContent = "保存中…"; done.disabled = true;
+          createCat(draft, list).then(function () {
+            close(); return loadAll();
+          }).then(function () {
+            toast("「" + draft.name + "」已建好，共 " + list.length + " 个表情包");
+          }).catch(function (e) { done.textContent = "完成创建"; done.disabled = false; toast("创建失败：" + e.message); });
+        });
+        row.appendChild(back); row.appendChild(done); foot.appendChild(row);
+      }
+    }
+    go(1);
+  });
+}
+
+/* SECTION: info card */
+function openCard(cat){
+  openModal("小猫信息卡", function (bd, foot, close){
+    var box = el("div"); box.className = "card-row";
+    var av = el("div", "avatar xl"); av.appendChild(el("span", "ini")); av.appendChild(el("img"));
+    var meta = el("div"); meta.style.cssText = "flex:1;min-width:0";
+    var nm = el("div"); nm.style.cssText = "font-size:20px;font-weight:800"; nm.textContent = cat.name;
+    var al = el("div"); al.style.marginTop = "6px";
+    (cat.alias || []).forEach(function (a) { var t = el("span", "tag"); t.textContent = "别名 " + a; al.appendChild(t); });
+    meta.appendChild(nm); meta.appendChild(al);
+    if (cat.intro) { var it = el("div"); it.className = "hint"; it.textContent = cat.intro; meta.appendChild(it); }
+    box.appendChild(av); box.appendChild(meta); bd.appendChild(box);
+    setAvatar(av, cat, "xl");
+
+    var view = el("div"); view.style.cssText = "background:#fff;border-radius:14px;margin-top:12px;overflow:hidden";
+    var form = el("div", "hidden"); form.style.cssText = "background:#fff;border-radius:14px;margin-top:12px";
+    function row(k, v){
+      var r = el("div", "row");
+      var a = el("div", "k"); a.textContent = k;
+      var b = el("div", "v"); b.textContent = v || "未填写";
+      r.appendChild(a); r.appendChild(b); view.appendChild(r);
+    }
+    row("主名", cat.name); row("别名", (cat.alias || []).join(" / ")); row("年龄", cat.age);
+    row("性别", cat.gender); row("体重", cat.weight); row("一句话介绍", cat.intro);
+    row("创建者", cat.owner);
+    row("表情包数量", cat.stickers.length + " 个（动图 " + cat.stickers.filter(function (s) { return s.kind === "gif"; }).length +
+        " · 照片 " + cat.stickers.filter(function (s) { return s.kind === "photo"; }).length + "）");
+    row("点赞 / 评论", cat.likes.length + " / " + cat.comments.length);
+    row("发布时间", ago(cat.ts));
+    bd.appendChild(view); bd.appendChild(form);
+
+    var d = { name: cat.name, aliasRaw: (cat.alias || []).join(" "), age: cat.age, gender: cat.gender, weight: cat.weight, intro: cat.intro, avatar: cat.avatar };
+    function f(label, key, req, isSel){
+      var fd = el("div", "field");
+      var l = el("label"); l.textContent = label + (req ? " *" : "");
+      if (isSel) {
+        var s = el("select");
+        [["", "不填"], ["弟弟", "弟弟"], ["妹妹", "妹妹"], ["不确定", "不确定"]].forEach(function (o) {
+          var op = el("option"); op.value = o[0]; op.textContent = o[1]; if (o[0] === d.gender) op.selected = true; s.appendChild(op);
+        });
+        s.addEventListener("change", function () { d.gender = s.value; });
+        fd.appendChild(l); fd.appendChild(s); form.appendChild(fd); return;
+      }
+      var inp = el("input"); inp.type = "text"; inp.value = d[key] || "";
+      inp.addEventListener("input", function () { d[key] = inp.value.trim(); });
+      fd.appendChild(l); fd.appendChild(inp); form.appendChild(fd);
+    }
+    f("主名", "name", true); f("别名", "aliasRaw"); f("年龄", "age"); f("性别", "gender", false, true); f("体重", "weight"); f("一句话介绍", "intro");
+    var avRow = el("div", "field");
+    var avL = el("label"); avL.textContent = "头像";
+    var avB = el("button", "chip"); avB.textContent = "更换头像";
+    avB.addEventListener("click", function () {
+      if (!needCloud()) return;
+      var inp = pickFile("image/*");
+      inp.addEventListener("change", function () {
+        var f2 = inp.files && inp.files[0]; if (!f2) return;
+        avB.textContent = "上传中…"; avB.disabled = true;
+        uploadFile(f2).then(function (r) {
+          d.avatar = r.url; setAvatar(av, { name: d.name, avatar: r.url }, "xl");
+          avB.textContent = "换一张（记得保存）"; avB.disabled = false;
+        }).catch(function (e) { avB.textContent = "更换头像"; avB.disabled = false; toast("头像上传失败：" + e.message); });
+      });
+      inp.click();
+    });
+    avRow.appendChild(avL); avRow.appendChild(avB); form.appendChild(avRow);
+
+    foot.innerHTML = "";
+    var b1 = el("button", "btn warm"); b1.textContent = "修改小猫信息";
+    var b2 = el("div", "btn-row hidden");
+    var cancel = el("button", "btn ghost"); cancel.textContent = "取消";
+    var ok = el("button", "btn"); ok.textContent = "保存修改";
+    b2.appendChild(cancel); b2.appendChild(ok);
+    foot.appendChild(b1); foot.appendChild(b2);
+    b1.addEventListener("click", function () { b1.classList.add("hidden"); b2.classList.remove("hidden"); form.classList.remove("hidden"); view.classList.add("hidden"); });
+    cancel.addEventListener("click", function () { b1.classList.remove("hidden"); b2.classList.add("hidden"); form.classList.add("hidden"); view.classList.remove("hidden"); });
+    ok.addEventListener("click", function () {
+      if (!d.name) { toast("主名不能为空"); return; }
+      if (!needCloud()) return;
+      ok.textContent = "保存中…"; ok.disabled = true;
+      patchCat(cat.id, {
+        name: d.name, aliases: d.aliasRaw.split(/[\s,，、/]+/).filter(Boolean).slice(0, 4),
+        age: d.age, gender: d.gender, weight: d.weight, intro: d.intro, avatar_url: d.avatar
+      }).then(function () { close(); return loadAll(); })
+        .then(function(){ toast("信息卡已更新"); })
+        .catch(function (e) { ok.textContent = "保存修改"; ok.disabled = false; toast("保存失败：" + e.message); });
+    });
+  });
+}
+
+/* SECTION: add stickers */
+function openUpload(cat){
+  openModal("给「" + cat.name + "」新增表情包", function (bd, foot, close){
+    var got = { zones: null };
+    bd.appendChild(uploader(function (z) { got.zones = z; }));
+    var btn = el("button", "btn"); btn.textContent = "保存并加入表情包库";
+    btn.addEventListener("click", function () {
+      if (!needCloud()) return;
+      var list = got.zones.gif.concat(got.zones.photo);
+      if (!list.length) { toast("先添加至少一个表情包"); return; }
+      btn.textContent = "保存中…"; btn.disabled = true;
+      addStickers(cat.id, list).then(function () { close(); return loadAll(); })
+        .then(function () { toast("已新增 " + list.length + " 个表情包"); })
+        .catch(function (e) { btn.textContent = "保存并加入表情包库"; btn.disabled = false; toast("保存失败：" + e.message); });
+    });
+    foot.innerHTML = ""; foot.appendChild(btn);
+  });
+}
+
+/* SECTION: me page */
+function renderMe(){
+  var av = $("#meAv");
+  if (!av.querySelector(".ini")) av.appendChild(el("span", "ini"));
+  if (!av.querySelector("img")) av.appendChild(el("img"));
+  setAvatar(av, { name: user.name, avatar: user.avatar });
+  var nm = $("#meName"); nm.textContent = user.name || "铲屎官";
+  var cats = MODEL.cats.length;
+  var st = 0, gifs = 0, likes = 0, cms = 0;
+  MODEL.cats.forEach(function (c) {
+    likes += c.likes.length; cms += c.comments.length;
+    c.stickers.forEach(function (s) { st++; if (s.kind === "gif") gifs++; });
+  });
+  var sg = $("#meStats"); sg.innerHTML = "";
+  [["小猫库", cats], ["表情包", st], ["其中动图", gifs], ["收到的点赞", likes], ["评论", cms]].forEach(function (p) {
+    var d = el("div", "stat"); var b = el("b"); b.textContent = p[1]; var s = el("span"); s.textContent = p[0];
+    d.appendChild(b); d.appendChild(s); sg.appendChild(d);
+  });
+  var ml = $("#meList"); ml.innerHTML = "";
+  if (!MODEL.cats.length) {
+    var e = el("div", "row"); var t = el("div", "k"); t.textContent = cloudOK ? "云端还没有小猫" : "云端未连接，暂无数据";
+    e.appendChild(t); ml.appendChild(e);
+  }
+  MODEL.cats.forEach(function (c) {
+    var r = el("div", "row");
+    var a = el("div", "avatar"); a.appendChild(el("span", "ini")); a.appendChild(el("img"));
+    a.style.cssText = "width:38px;height:38px;flex-basis:38px;border-radius:11px";
+    setAvatar(a, c);
+    var k = el("div", "k");
+    var n1 = el("div"); n1.style.fontWeight = "700"; n1.textContent = c.name;
+    var n2 = el("div"); n2.style.cssText = "font-size:12px;color:var(--ink3)";
+    n2.textContent = c.stickers.length + " 个表情包 · " + c.likes.length + " 赞 · " + c.comments.length + " 评论";
+    k.appendChild(n1); k.appendChild(n2);
+    var go = el("button", "chip"); go.textContent = "信息卡";
+    go.addEventListener("click", function(){ openCard(c); });
+    var del = el("button", "chip"); del.textContent = "删除"; del.style.color = "#fa5151";
+    del.addEventListener("click", function () {
+      if (!needCloud()) return;
+      if (!window.confirm("删除「" + c.name + "」和它全部的表情包？这是云端共享库，所有人都将看不到。")) return;
+      del.textContent = "删除中"; del.disabled = true;
+      removeCat(c.id).then(function () { return loadAll(); }).then(function(){ toast("已删除"); })
+        .catch(function (e) { del.textContent = "删除"; del.disabled = false; toast("删除失败：" + e.message); });
+    });
+    r.appendChild(a); r.appendChild(k); r.appendChild(go); r.appendChild(del);
+    ml.appendChild(r);
+  });
+  var cu = $("#cfgUrl"), ck = $("#cfgKey");
+  if (cu && !cu.value) cu.value = cfg.url;
+  if (ck && !ck.value) ck.value = cfg.key;
+}
+function openMeEdit(){
+  openModal("设置我的头像和名字", function (bd, foot, close){
+    var d = { name: user.name, avatar: user.avatar };
+    var top = el("div"); top.className = "card-row";
+    var av = el("div", "avatar xl"); av.appendChild(el("span", "ini")); av.appendChild(el("img"));
+    setAvatar(av, d, "xl");
+    var pick = el("button", "btn warm"); pick.textContent = "上传头像"; pick.style.cssText = "height:42px;flex:1;min-width:0;width:auto";
+    pick.addEventListener("click", function () {
+      if (!needCloud()) return;
+      var inp = pickFile("image/*");
+      inp.addEventListener("change", function () {
+        var f = inp.files && inp.files[0]; if (!f) return;
+        pick.textContent = "上传中…"; pick.disabled = true;
+        uploadFile(f).then(function (r) { d.avatar = r.url; setAvatar(av, d, "xl"); pick.textContent = "换一张（记得保存）"; pick.disabled = false; })
+          .catch(function (e) { pick.textContent = "上传头像"; pick.disabled = false; toast("头像上传失败：" + e.message); });
+      });
+      inp.click();
+    });
+    var rm = el("button", "chip"); rm.textContent = "用名字首字";
+    rm.addEventListener("click", function () { d.avatar = ""; setAvatar(av, d, "xl"); });
+    var col = el("div"); col.style.cssText = "flex:1;min-width:0;display:flex;flex-direction:column;gap:8px";
+    col.appendChild(pick); col.appendChild(rm);
+    top.appendChild(av); top.appendChild(col); bd.appendChild(top);
+
+    var card = el("div"); card.style.cssText = "background:#fff;border-radius:14px;margin-top:12px";
+    var fd = el("div", "field");
+    var l = el("label"); l.textContent = "名字 *";
+    var inp2 = el("input"); inp2.type = "text"; inp2.value = d.name; inp2.placeholder = "给自己起个名字";
+    inp2.addEventListener("input", function () { d.name = inp2.value.trim(); });
+    fd.appendChild(l); fd.appendChild(inp2); card.appendChild(fd); bd.appendChild(card);
+
+    foot.innerHTML = "";
+    var ok = el("button", "btn"); ok.textContent = "保存";
+    ok.addEventListener("click", function () {
+      if (!d.name) { toast("名字不能为空"); return; }
+      user.name = d.name; user.avatar = d.avatar; saveUser();
+      close(); renderMe(); toast("已保存（只保存在你自己手机上）");
+    });
+    foot.appendChild(ok);
+  });
+}
+
+/* SECTION: welcome */
+function paws(){
+  var f = $("#pawField");
+  if (!f || f.childElementCount) return;
+  for (var i = 0; i < 14; i++) {
+    var p = el("div", "paw"); p.textContent = "🐾";
+    p.style.left = (Math.random() * 94) + "%";
+    p.style.top = (58 + Math.random() * 40) + "%";
+    p.style.fontSize = (14 + Math.random() * 18) + "px";
+    p.style.animationDelay = (Math.random() * 7) + "s";
+    p.style.animationDuration = (7 + Math.random() * 6) + "s";
+    f.appendChild(p);
+  }
+}
+function heroLoop(){
+  var imgs = $$("#heroLoop .hero-img");
+  if (!imgs.length) return;
+  var n = imgs.length, cur = -1, timer = null;
+  function show(i){
+    if (i === cur) return;
+    if (cur >= 0) imgs[cur].classList.remove("on");
+    cur = i;
+    var im = imgs[cur];
+    if (!im.getAttribute("src")) im.src = im.dataset.image;
+    im.classList.add("on");
+    var nx = imgs[(cur + 1) % n];
+    if (nx && !nx.getAttribute("src")) nx.src = nx.dataset.image;
+    var c = document.getElementById("heroCount");
+    if (c) c.textContent = (cur + 1) + " / " + n;
+  }
+  show(0);
+  function start(){ if (!timer) timer = setInterval(function(){ show((cur + 1) % n); }, 1500); }
+  function stop(){ if (timer) { clearInterval(timer); timer = null; } }
+  start();
+  document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
+}
+
+/* SECTION: tab & boot */
+function switchTab(t){
+  tab = t;
+  $("#feedPane").classList.toggle("hidden", t !== "feed");
+  $("#mePane").classList.toggle("hidden", t !== "me");
+  $$(".tab").forEach(function (b) { b.classList.toggle("on", b.dataset.tab === t); });
+  render();
+}
+function boot(){
+  paws();
+  heroLoop();
+  $("#btnEnter").addEventListener("click", function () {
+    $("#welcome").classList.add("hidden");
+    $("#app").classList.remove("hidden");
+    switchTab("feed");
+    loadAll();
+    if (!pollTimer) pollTimer = setInterval(function () { if (!document.hidden && cloudOK) loadAll(); }, 25000);
+  });
+  $("#btnNew").addEventListener("click", openCreate);
+  $("#q").addEventListener("input", renderFeed);
+  $("#btnEditMe").addEventListener("click", openMeEdit);
+  $$("[data-tab]").filter(function (b) { return b.classList.contains("tab"); })
+    .forEach(function (b) { b.addEventListener("click", function(){ switchTab(b.dataset.tab); }); });
+
+  var bs = $("#btnSaveCfg");
+  if (bs) bs.addEventListener("click", function () {
+    var u = ($("#cfgUrl").value || "").trim().replace(/\/+$/, "");
+    var k = ($("#cfgKey").value || "").trim();
+    if (!/^https:\/\//.test(u)) { toast("Project URL 要以 https:// 开头"); return; }
+    if (k.length < 20) { toast("密钥看起来不完整，请用控制台里的复制按钮重新复制"); return; }
+    cfg = { url: u, key: k, bucket: CFG_DEFAULT.bucket };
+    try { localStorage.setItem(CFG_LS, JSON.stringify(cfg)); } catch (e) {}
+    bs.textContent = "连接中…";
+    loadAll().then(function () { bs.textContent = "保存并重连"; toast(cloudOK ? "云端已连接" : "还是连不上，检查密钥"); });
+  });
+  var br = $("#btnRefresh");
+  if (br) br.addEventListener("click", function(){ loadAll(); toast("已重新载入"); });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { $("#modalRoot").innerHTML = ""; $("#lightbox").classList.add("hidden"); }
+  });
+  setCloud("", "等待连接云端…");
+}
+boot();
+
+</script>
+</body>
+</html>
