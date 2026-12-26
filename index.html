@@ -1368,5 +1368,69 @@ function boot(){
 boot();
 
 </script>
+  <script>
+(function(){
+  // 1. 修复点赞/写入返回空内容导致的 Unexpected end of JSON input
+  if (window.Response && Response.prototype && Response.prototype.json) {
+    const _json = Response.prototype.json;
+    Response.prototype.json = function() {
+      return this.clone().text().then(function(txt) {
+        if (!txt || !txt.trim()) return null;
+        try { return JSON.parse(txt); } catch (e) { return _json.call(this); }
+      });
+    };
+  }
+
+  // 2. 修复用户头像/名字刷新后回到“铲屎官”
+  const KEY = 'catworld_me_profile_v2';
+
+  function saveMe() {
+    const nameEl = document.getElementById('meName');
+    const avEl = document.getElementById('meAv');
+    if (!nameEl && !avEl) return;
+    const data = {
+      name: nameEl ? nameEl.textContent.trim() : '',
+      avHtml: avEl ? avEl.innerHTML : ''
+    };
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  }
+
+  function restoreMe() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      const nameEl = document.getElementById('meName');
+      const avEl = document.getElementById('meAv');
+      if (nameEl && data.name && data.name !== '铲屎官') nameEl.textContent = data.name;
+      if (avEl && data.avHtml) avEl.innerHTML = data.avHtml;
+    } catch (e) {}
+  }
+
+  // 用户修改后自动保存
+  document.addEventListener('click', function(e) {
+    if (e.target && (e.target.id === 'btnEditMe' || e.target.closest('#btnEditMe'))) {
+      setTimeout(saveMe, 500);
+      setTimeout(saveMe, 1500);
+    }
+  });
+
+  // 监听名字/头像变化，变了就存
+  window.addEventListener('DOMContentLoaded', function() {
+    restoreMe();
+    setTimeout(restoreMe, 800);
+    setTimeout(restoreMe, 2000);
+
+    const nameEl = document.getElementById('meName');
+    const avEl = document.getElementById('meAv');
+    const ob = new MutationObserver(function() {
+      // 页面加载稳定后再保存，避免被默认值覆盖
+      if (document.readyState === 'complete') saveMe();
+    });
+    if (nameEl) ob.observe(nameEl, { childList: true, characterData: true, subtree: true });
+    if (avEl) ob.observe(avEl, { childList: true, attributes: true, subtree: true });
+  });
+})();
+</script>
 </body>
 </html>
